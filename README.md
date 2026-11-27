@@ -118,31 +118,10 @@ Mantener los dispositivos actualizados: Instalar las actualizaciones del sistema
 Cerrar las sesiones: Siempre cerrar las cuentas cuando se utilizan computadoras compartidas o escolares.
 Advertencia sobre una amenaza informática
 
-⚠️ ¡Cuidado con el phishing!
+ ¡Cuidado con el phishing!
 
 Los delincuentes pueden enviar correos o mensajes falsos haciéndose pasar por empresas, bancos o instituciones conocidas para robar nuestras contraseñas y datos personales. Nunca debemos ingresar información privada en enlaces sospechosos.
 
 Reflexión final
 
 La seguridad informática es responsabilidad de todos. Cada vez que utilizamos Internet estamos expuestos a diferentes riesgos, por eso debemos actuar con cuidado y responsabilidad. Proteger nuestros datos personales, utilizar contraseñas seguras y reconocer posibles engaños son acciones pequeñas que pueden evitar grandes problemas. Navegar seguros también depende de nosotros.
-
-Parte E - Publicación en GitHub
-
-Para entregar el trabajo:
-
-Ingresar a GitHub.
-Crear un repositorio nuevo llamado seguridad-informatica-apellido-nombre.
-Seleccionar la opción de crear un archivo README.md.
-Copiar y pegar todas las respuestas de este trabajo.
-Completar los datos personales.
-Guardar los cambios y comprobar que el archivo se vea correctamente.
-
-Estructura final del repositorio:
-
-text
-seguridad-informatica-apellido-nombre/
-│
-└── README.md
-
-
-¡Trabajo práctico completo!
