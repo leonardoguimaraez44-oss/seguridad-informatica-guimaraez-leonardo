@@ -1,127 +1,126 @@
-# seguridad-informatica-guimaraez-leonardo
 Seguridad Informática
 Datos del estudiante
-Nombre y apellido: Leonardo Guimaraez
-Curso: 5to A
+Nombre y apellido: leonardo guimaraez
+Curso: 5toa
 Materia: desarrollo de soluciones
 Parte A - Investigación
 
 1. ¿Qué es la seguridad informática y cuál es su importancia?
 
-La seguridad informática es el conjunto de medidas que se utilizan para proteger computadoras, redes y datos de amenazas o ataques. Es importante porque permite mantener nuestra información segura y evitar que otras personas accedan a ella sin permiso.
+Es la forma de cuidar nuestros dispositivos y la información que tenemos en ellos. Es importante porque nos ayuda a evitar robos de datos, virus y problemas cuando usamos Internet.
 
 2. ¿Qué significan los principios de confidencialidad, integridad y disponibilidad?
 
-La confidencialidad significa que solo las personas autorizadas pueden acceder a la información. La integridad garantiza que los datos no sean modificados sin permiso, mientras que la disponibilidad permite acceder a ellos cuando sea necesario.
+La confidencialidad significa que nuestra información solo puede verla quien tiene permiso. La integridad es que los datos no sean cambiados y la disponibilidad significa que podamos acceder a ellos cuando los necesitemos.
 
 3. ¿Cuál es la diferencia entre virus, malware y ransomware?
 
-El malware es cualquier programa creado para causar daño o realizar acciones no autorizadas. Un virus es un tipo de malware que puede propagarse infectando archivos, mientras que el ransomware bloquea o cifra la información y exige dinero para recuperarla.
+Un virus es algo que puede infectar una computadora y afectar sus archivos. Malware es cualquier programa que busca hacer daño y ransomware es uno que bloquea los archivos y pide dinero para desbloquearlos.
 
 4. ¿Qué es el phishing? ¿Cómo podemos reconocerlo?
 
-El phishing es una técnica de engaño que utilizan los delincuentes para robar información personal, contraseñas o datos bancarios. Podemos reconocerlo cuando recibimos mensajes sospechosos, enlaces desconocidos, errores de escritura o pedidos urgentes de información personal.
+Es un engaño que busca que una persona entregue sus datos o contraseñas. Podemos reconocerlo si recibimos mensajes extraños, enlaces desconocidos o pedidos urgentes de información.
 
 5. ¿Qué es la ingeniería social?
 
-La ingeniería social es una técnica que consiste en engañar o manipular a las personas para conseguir información privada o lograr que realicen determinadas acciones. Por ejemplo, alguien puede hacerse pasar por un empleado de una empresa para conseguir una contraseña.
+Es cuando alguien engaña a otra persona para conseguir información privada. Por ejemplo, puede hacerse pasar por alguien conocido para pedir una contraseña.
 
 6. ¿Qué características debe tener una contraseña segura?
 
-Una contraseña segura debe ser larga y combinar letras mayúsculas, minúsculas, números y símbolos. También debe ser difícil de adivinar, diferente para cada cuenta y no debe compartirse con otras personas.
+Tiene que ser difícil de adivinar, tener varias letras, números y símbolos, y no usar información personal como nuestro nombre o fecha de nacimiento.
 
 7. ¿Qué diferencia existe entre un hacker White Hat y un Black Hat?
 
-Un hacker White Hat utiliza sus conocimientos informáticos de manera ética y autorizada para encontrar errores y mejorar la seguridad de los sistemas. En cambio, un Black Hat utiliza sus conocimientos para ingresar sin permiso, robar información o causar daños.
+El White Hat usa sus conocimientos para ayudar a proteger sistemas y encontrar errores. El Black Hat los utiliza para entrar sin permiso, robar información o causar problemas.
 
 8. ¿Por qué es importante realizar copias de seguridad?
 
-Las copias de seguridad permiten recuperar archivos importantes cuando se pierden, se dañan o son afectados por un virus. Son importantes porque ayudan a evitar la pérdida definitiva de información.
+Porque si perdemos archivos o se rompe nuestra computadora podemos recuperar la información. Así evitamos perder fotos, trabajos y documentos importantes.
 
 Parte B - Análisis de situaciones
 Situación 1: El correo sospechoso
 
 a. ¿Qué amenaza informática podría estar presente?
 
-Podría tratarse de un ataque de phishing, ya que el correo intenta engañar al estudiante para que entregue su contraseña mediante un enlace falso.
+Puede ser un caso de phishing, porque el correo intenta engañar al estudiante para que entregue su contraseña.
 
 b. ¿Qué debería hacer el estudiante?
 
-No debería ingresar al enlace ni compartir sus datos personales. Debería eliminar o denunciar el correo y verificar el estado de su cuenta ingresando directamente desde la página o aplicación oficial de Google.
+No debe abrir el enlace ni poner sus datos. Lo mejor es borrar el mensaje y revisar su cuenta desde la página oficial de Google.
 
 c. ¿Qué podría suceder si ingresa sus datos?
 
-Los delincuentes podrían robar su contraseña, ingresar a su cuenta, acceder a sus archivos y utilizar su información personal sin autorización.
+Podrían robarle la cuenta, ver sus mensajes y usar su información sin permiso.
 
 Situación 2: La contraseña compartida
 
 a. ¿Qué errores de seguridad está cometiendo?
 
-Está utilizando la misma contraseña para diferentes cuentas y además la comparte con otra persona. Esto representa un riesgo porque pierde el control sobre quién puede acceder a su información.
+Está usando la misma contraseña en varias cuentas y también se la está dando a otra persona. Eso es peligroso porque cualquiera que la conozca podría entrar a sus cuentas.
 
 b. ¿Qué consecuencias podría tener?
 
-Si alguien descubre su contraseña, podría ingresar a todas sus cuentas, robar información personal, modificar sus datos o hacerse pasar por él en las redes sociales.
+Podrían entrar a sus redes sociales, correo y plataforma escolar, cambiar sus contraseñas o usar sus cuentas para hacer cosas en su nombre.
 
 c. ¿Qué medidas debería implementar?
 
-Debería cambiar sus contraseñas, utilizar una diferente para cada cuenta y no compartirlas con nadie. También sería recomendable activar la verificación en dos pasos para mejorar la protección.
+Debería cambiar sus contraseñas, usar una diferente para cada cuenta y no compartirlas con nadie.
 
 Situación 3: Archivos bloqueados
 
 a. ¿Qué tipo de amenaza podría ser?
 
-Podría tratarse de un ransomware, un tipo de malware que bloquea o cifra los archivos de una computadora y exige un pago para recuperarlos.
+Podría ser ransomware, porque es un programa que bloquea los archivos y pide dinero para recuperarlos.
 
 b. ¿Qué daños podría provocar?
 
-Podría provocar la pérdida de documentos importantes, impedir el funcionamiento de la computadora y afectar la información de estudiantes y docentes. También podría generar pérdidas económicas.
+Se podrían perder trabajos, fotos y documentos importantes. Además, la computadora podría dejar de funcionar correctamente.
 
 c. ¿Qué medidas permitirían prevenir esta situación?
 
-Mantener actualizado el antivirus y el sistema operativo, evitar descargar archivos desconocidos y no abrir enlaces sospechosos. Además, es importante realizar copias de seguridad periódicas de los archivos.
+Tener un antivirus, no descargar cosas desconocidas, actualizar la computadora y guardar copias de los archivos importantes.
 
 Parte C - Seguridad en una escuela
-1. Identifiquen cinco riesgos de seguridad informática.
-Virus y malware: Las computadoras pueden infectarse al descargar archivos peligrosos.
-Robo de contraseñas: Alguien podría obtener las claves de docentes o estudiantes.
-Phishing: Los integrantes de la escuela podrían recibir mensajes falsos para robar sus datos.
-Acceso no autorizado al Wi-Fi: Personas externas podrían ingresar a la red institucional.
-Pérdida de información: Los archivos administrativos o datos de estudiantes podrían perderse por fallas técnicas o ataques informáticos.
-2. Propongan una medida preventiva para cada riesgo.
-Instalar antivirus y mantener actualizados los sistemas operativos.
-Utilizar contraseñas seguras y diferentes para cada cuenta.
-Capacitar a docentes y estudiantes para reconocer correos y enlaces sospechosos.
-Proteger la red Wi-Fi con una contraseña segura y limitar el acceso a personas autorizadas.
-Realizar copias de seguridad periódicas y guardarlas en lugares seguros.
+1. Cinco riesgos de seguridad informática
+Que las computadoras tengan virus por descargar archivos peligrosos.
+Que alguien descubra las contraseñas de los estudiantes.
+Que se roben datos personales de los alumnos.
+Que personas desconocidas se conecten al Wi-Fi de la escuela.
+Que se borren o pierdan documentos importantes.
+2. Una medida preventiva para cada riesgo
+Tener un antivirus instalado y actualizado.
+Crear contraseñas difíciles y no compartirlas.
+Guardar los datos personales en lugares protegidos.
+Poner una contraseña segura al Wi-Fi y compartirla solo con quienes corresponda.
+Hacer copias de seguridad para no perder los documentos.
 3. ¿Cómo protegerían la información personal de los estudiantes?
 
-Protegeríamos los datos personales mediante contraseñas seguras, sistemas de acceso restringido y permisos para que solamente las personas autorizadas puedan consultar la información. También evitaríamos compartir datos privados sin autorización y realizaríamos copias de seguridad para prevenir pérdidas.
+No compartiría sus datos con personas desconocidas y permitiría que solo los profesores y directivos autorizados puedan verlos. También usaría contraseñas para proteger los archivos y las cuentas de la escuela.
 
-4. Elaboren cinco reglas de seguridad informática.
-No compartir contraseñas con compañeros ni con personas desconocidas.
-No abrir enlaces o archivos de correos sospechosos.
-Utilizar las computadoras y la red escolar de manera responsable.
-Cerrar las sesiones de las cuentas al terminar de utilizar una computadora.
-Avisar a un docente o responsable técnico cuando se detecte una amenaza o problema de seguridad.
+4. Cinco reglas de seguridad informática
+No compartir nuestras contraseñas.
+No entrar a enlaces que parezcan sospechosos.
+No descargar archivos de páginas desconocidas.
+Cerrar nuestras cuentas cuando usamos una computadora compartida.
+Respetar la privacidad y los datos de los demás.
 Parte D - Producción propia
 Navegar seguros también depende de nosotros
 Eslogan
 
-"Pensá antes de hacer clic, protegé tus datos y navegá con seguridad".
+"Pensá antes de hacer clic, tu seguridad es importante".
 
 Cinco recomendaciones para navegar de forma segura
-Usar contraseñas seguras: Crear claves largas y diferentes para cada cuenta.
-No compartir información personal: Evitar publicar direcciones, teléfonos, contraseñas y otros datos privados.
-Verificar los enlaces: Antes de hacer clic, comprobar que las páginas sean confiables.
-Mantener los dispositivos actualizados: Instalar las actualizaciones del sistema operativo y del antivirus.
-Cerrar las sesiones: Siempre cerrar las cuentas cuando se utilizan computadoras compartidas o escolares.
+No compartir información personal con desconocidos.
+Usar contraseñas que sean difíciles de descubrir.
+Revisar si una página es segura antes de ingresar datos.
+No abrir mensajes ni archivos que parezcan extraños.
+Mantener el celular y la computadora actualizados.
 Advertencia sobre una amenaza informática
 
- ¡Cuidado con el phishing!
+¡Cuidado con los mensajes falsos!
 
-Los delincuentes pueden enviar correos o mensajes falsos haciéndose pasar por empresas, bancos o instituciones conocidas para robar nuestras contraseñas y datos personales. Nunca debemos ingresar información privada en enlaces sospechosos.
+A veces recibimos mensajes que parecen verdaderos, pero en realidad buscan robarnos las contraseñas. Nunca debemos confiar en enlaces desconocidos ni entregar nuestros datos por mensajes.
 
 Reflexión final
 
-La seguridad informática es responsabilidad de todos. Cada vez que utilizamos Internet estamos expuestos a diferentes riesgos, por eso debemos actuar con cuidado y responsabilidad. Proteger nuestros datos personales, utilizar contraseñas seguras y reconocer posibles engaños son acciones pequeñas que pueden evitar grandes problemas. Navegar seguros también depende de nosotros.
+Para mí, navegar de forma segura es importante porque hoy usamos Internet para estudiar, comunicarnos y divertirnos. Tenemos que aprender a cuidarnos y pensar antes de compartir algo, porque nuestros datos personales también son importantes.
