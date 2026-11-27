@@ -1,5 +1,5 @@
 Seguridad Informática
-Datos del estudiante
+
 Nombre y apellido: leonardo guimaraez
 Curso: 5toa
 Materia: desarrollo de soluciones
