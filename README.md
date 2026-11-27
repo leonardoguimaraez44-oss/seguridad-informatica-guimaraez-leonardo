@@ -103,6 +103,8 @@ No entrar a enlaces que parezcan sospechosos.
 No descargar archivos de páginas desconocidas.
 Cerrar nuestras cuentas cuando usamos una computadora compartida.
 Respetar la privacidad y los datos de los demás.
+
+
 Parte D - Producción propia
 Navegar seguros también depende de nosotros
 Eslogan
